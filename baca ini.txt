@@ -1,0 +1,2 @@
+ini membutuhkan engine ursina, jika ursina tidak tersedia silahkan download lagi melalui cmd
+dengan mengetik "pip install ursina"
